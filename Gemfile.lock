@@ -1,22 +1,22 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    cbor (0.5.10.2)
-    nokogiri (1.19.4-arm64-darwin)
+    cbor (0.6.2.2)
+    nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
     racc (1.8.1)
 
 PLATFORMS
   arm64-darwin-24
-  ruby
+  arm64-darwin-27
 
 DEPENDENCIES
   cbor
   nokogiri
 
 CHECKSUMS
-  cbor (0.5.10.2) sha256=df5104f7a62c881123e6505441b1e276208be1771540c2cc3b1de8a210a7c52c
-  nokogiri (1.19.4-arm64-darwin) sha256=a46db9853286e6597b36ebc6953817d15acf3a299583eb3f89fdc6f91dd63527
+  cbor (0.6.2.2) sha256=e8b09d8d8e983956b7aac991aa53a4d8ce721ce0cc3d8f5c8b2b2d8ffb5b98cd
+  nokogiri (1.19.7-arm64-darwin) sha256=f27d7f25f4873fbc3aa35a2cc2fb680c98555fec1925348da439d0869d541142
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
 
 BUNDLED WITH
